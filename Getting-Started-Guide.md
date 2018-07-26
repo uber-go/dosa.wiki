@@ -48,7 +48,7 @@ Create main.go as follows:
     import (
         "context"
         "github.com/uber-go/dosa"
-        _ "github.com/uber-go/dosa/connectors/cassandra"
+        _ "github.com/uber-go/dosa/connectors"
     )
 
     func main() {
